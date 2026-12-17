@@ -1,16 +1,34 @@
-## Hi there 👋
+# Ali Moghaddam
 
-<!--
-**alimeshkinmoghaddam/alimeshkinmoghaddam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer
 
-Here are some ideas to get you started:
+Computer Engineering student and Software Developer focused on building practical software solutions and developing reliable applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in software engineering, application development, database design, and automation. I continuously work on improving my technical skills, writing clean and maintainable code, and exploring modern development technologies.
+
+### Technical Skills
+
+- **Programming Languages:** C#, Python
+- **Frameworks & Technologies:** .NET, ASP.NET Core
+- **Databases:** Microsoft SQL Server
+- **Tools & Platforms:** Git, GitHub, Visual Studio, VS Code
+
+### Areas of Interest
+
+- Software Architecture and Design
+- Backend Development
+- Database Design and Management
+- Automation and Application Development
+- Problem Solving and Clean Code
+
+### Currently Focused On
+
+- Improving software architecture and development practices
+- Expanding knowledge of .NET technologies
+- Developing practical Python applications
+- Building scalable and maintainable software solutions
+
+---
+
+**Ali Moghaddam**  
+Software Developer

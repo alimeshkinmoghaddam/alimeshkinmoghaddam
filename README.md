@@ -23,3 +23,7 @@ Interested in software engineering, application development, database design, an
 * Database Design and Management
 * Automation and Application Development
 * Problem Solving and Clean Code
+
+## Contact
+
+* LinkedIn: [Ali Moghaddam](https://www.linkedin.com/in/ali-moghaddam-89618a430/)

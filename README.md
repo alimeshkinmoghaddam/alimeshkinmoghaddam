@@ -1,9 +1,10 @@
-<p align="center">
+ <p align="center">
   <img src="assets/profile-banner.png" width="100%" alt="Ali Moghaddam - Software Developer">
 </p>
-# Ali Moghaddam
 
-### Software Developer
+<h1 align="center">Ali Moghaddam</h1>
+
+<h3 align="center">Software Developer</h3>
 
 Computer Engineering student and Software Developer focused on building practical software solutions and developing reliable applications.
 
@@ -33,5 +34,7 @@ Interested in software engineering, application development, database design, an
 
 ---
 
-**Ali Moghaddam**  
-Software Developer
+<p align="center">
+  <strong>Ali Moghaddam</strong><br>
+  Software Developer
+</p>

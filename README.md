@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/profile-banner.png" width="100%" alt="Ali Moghaddam - Software Developer">
+</p>
 # Ali Moghaddam
 
 ### Software Developer

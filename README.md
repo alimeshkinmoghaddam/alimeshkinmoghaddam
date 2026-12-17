@@ -19,7 +19,7 @@ Interested in software engineering, application development, database design, an
 ## Areas of Interest
 
 * Software Architecture and Design
-* Backend Development with .NET
+* Backend Development
 * Database Design and Management
 * Automation and Application Development
 * Problem Solving and Clean Code
